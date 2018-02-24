@@ -18,4 +18,4 @@ Install-SPSolution -Identity NY.ExportVersionHistory.wsp -GACDeployment
 
 Go to the site collection where you want to activate the feature. The feature is scoped at Site collection level.
 
-For more information please visit http://sharepointnadeem.blogspot.com/2012/07/export-version-history-of-sharepoint.html
+For more information please visit http://www.sharepointnadeem.com/2012/07/export-version-history-of-sharepoint.html
